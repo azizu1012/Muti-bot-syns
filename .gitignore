@@ -1,0 +1,43 @@
+# Virtual Environment
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
+bot.log
+
+# Database & Data
+*.db
+*.sqlite
+*.sqlite3
+data/
+uploaded_files/
+
+# Cache
+.cache/
+*.cache
+
+# Premium users
+premium_users.json
+
+# OS specific
+.DS_Store
