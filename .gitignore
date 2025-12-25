@@ -28,6 +28,18 @@ bot.log
 # Database & Data
 *.db
 *.sqlite
+*.db-backup
+
+# Instance-specific data (local, not tracked)
+instances/*/data/
+instances/*/*.json
+instances/*/uploaded_files/
+instances/*/bot.log
+
+# Shared data folders
+data/
+uploaded_files/
+
 *.sqlite3
 data/
 uploaded_files/
